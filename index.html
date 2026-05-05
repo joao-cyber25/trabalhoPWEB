@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Início - Homem-Aranha</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <canvas id="teiaCanvas"></canvas>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <h1 class="glitch" data-text="Homem-Aranha">Homem-Aranha</h1>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+        <li class="nav-item"><a class="nav-link" href="galeria.html">Galeria</a></li>
+        <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <div class="container">
+  
+    <p>
+      Bem-vindo ao universo do Homem-Aranha! Explore a história, habilidades e curiosidades
+      de um dos heróis mais icônicos da Marvel.
+    </p>
+    
+    <center>
+      <div class="col-md-4">
+        <img src="imagens/rascunho.jpg" class="img-fluid">
+      </div>
+    </center>
+  
+    <!-- DESTAQUE -->
+    <div class="card-custom mt-5">
+      <h3>Quem é o Homem-Aranha?</h3>
+      <p>
+        Peter Parker é um jovem comum que se tornou um herói extraordinário após ser picado
+        por uma aranha radioativa. Ele usa seus poderes para proteger a cidade de Nova York.
+      </p>
+    </div>
+  
+    <!-- HABILIDADES -->
+    <div class="card-custom mt-4">
+     <center><h3>Principais Habilidades</h3></center>
+      <ul class="lista-habilidades">
+        <li>🕷️ Sentido Aranha</li>
+        <li>🧗 Escalar paredes</li>
+        <li>🕸️ Lançar teias</li>
+        <li>💪 Super força</li>
+        <li>⚡ Reflexos rápidos</li>
+      </ul>
+    </div>
+  
+    <!-- DESTAQUE VISUAL (CARDS LADO A LADO) -->
+    <div class="row mt-4">
+  
+      <div class="col-md-6">
+        <div class="card-custom">
+          <h3>História</h3>
+          <p>
+            Criado em 1962 pela Marvel, o Homem-Aranha revolucionou os quadrinhos ao trazer
+            um herói jovem com problemas reais.
+          </p>
+        </div>
+      </div>
+  
+      <div class="col-md-6">
+        <div class="card-custom">
+          <h3>Inimigos</h3>
+          <p>
+            Entre seus principais inimigos estão Duende Verde, Doutor Octopus,
+            Venom e Electro.
+          </p>
+        </div>
+      </div>
+  
+    </div>
+  
+    <!-- CHAMADA PARA AÇÃO -->
+    <div class="card-custom mt-4 text-center">
+      <h3>Explore o Site</h3>
+      <p>
+        Acesse a galeria para ver imagens incríveis ou saiba mais na página "Sobre".
+      </p>
+  
+      <a href="galeria.html" class="btn btn-danger m-2">Ver Galeria</a>
+      <a href="sobre.html" class="btn btn-outline-light m-2">Saiba Mais</a>
+    </div>
+  
+  </div>
+  </section>
+</main>
+
+<footer class="text-white text-center py-3">
+  <p>João Víctor Silva Rodrigues 2°DS</p>
+</footer>
+
+<audio id="musica" autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mp3">
+</audio>
+
+<button onclick="toggleMusica()" class="btn btn-danger musica-btn">
+  🔊 Música
+</button>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

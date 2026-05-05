@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <canvas id="teiaCanvas"></canvas>
+
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand">🕷️ Spider-Man</a>
+    
+        <!-- BOTÃO -->
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+    
+        <!-- MENU -->
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+            <li class="nav-item"><a class="nav-link active" href="sobre.html">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link" href="galeria.html">Galeria</a></li>
+            <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+    
+      </div>
+    </nav>
+
+    <main>
+      <section class="text-center">
+        <div class="container">
+          <h2>Galeria</h2>
+          
+          <div class="row">
+            
+            <div class="col-md-4">
+              <div class="img-box" onclick="abrirModal('imagens/imagem1.webp')">
+                <img src="imagens/imagem1.webp" class="img-fluid">
+              </div>
+            </div>
+        
+            <div class="col-md-4">
+              <div class="img-box" onclick="abrirModal('imagens/imagem2.png')">
+                <img src="imagens/imagem2.png" class="img-fluid">
+              </div>
+            </div>
+        
+            <div class="col-md-4">
+              <div class="img-box" onclick="abrirModal('imagens/imagem3.jpg')">
+                <img src="imagens/imagem3.jpg" class="img-fluid">
+              </div>
+            </div>
+        
+          </div>
+    
+        </div>
+      </section>
+    </main>
+    
+    <!-- MODAL -->
+    <div id="modal" class="modal-custom" onclick="fecharModal()">
+      <img id="modalImg">
+    </div>
+
+<footer class="text-white text-center py-3">
+  <p>João Víctor Silva Rodrigues 2°DS</p>
+</footer>
+
+<audio id="musica" autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mp3">
+</audio>
+
+<button onclick="toggleMusica()" class="btn btn-danger musica-btn">
+  🔊 Música
+</button>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

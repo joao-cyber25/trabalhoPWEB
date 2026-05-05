@@ -1,0 +1,325 @@
+/* =========================
+   RESET E BASE
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0a0a0a, #1a1a1a);
+  color: #ffffff;
+}
+
+/* =========================
+   LAYOUT (FOOTER FIX)
+========================= */
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+footer {
+  margin-top: auto;
+  background: #000;
+  border-top: 2px solid red;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+  background: linear-gradient(90deg, #8b0000, #ff0000);
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.6);
+}
+
+.navbar-brand {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #000 !important;
+  background: white;
+  border-radius: 5px;
+}
+
+/* =========================
+   SEÇÕES
+========================= */
+section {
+  padding: 60px 20px;
+}
+
+/* =========================
+   TÍTULOS
+========================= */
+h1, h2, h3 {
+  color: #ff0000;
+  text-shadow: 0 0 8px rgba(255, 0, 0, 0.7);
+  margin-bottom: 20px;
+}
+
+/* =========================
+   TEXTO
+========================= */
+p {
+  color: #ddd;
+  line-height: 1.6;
+}
+
+/* =========================
+   CARDS (INICIO)
+========================= */
+.card-custom {
+  background: #111;
+  border: 1px solid red;
+  border-radius: 15px;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.card-custom:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 15px red;
+}
+
+/* =========================
+   BOTÕES
+========================= */
+.btn-danger {
+  background: linear-gradient(45deg, red, darkred);
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-danger:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px red;
+}
+
+/* =========================
+   GALERIA
+========================= */
+img {
+  transition: 0.3s;
+}
+
+img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px red;
+}
+
+/* =========================
+   FORMULÁRIO
+========================= */
+input, textarea {
+  background: #111 !important;
+  color: white !important;
+  border: 1px solid red !important;
+}
+
+input:focus, textarea:focus {
+  box-shadow: 0 0 10px red !important;
+}
+
+/* =========================
+   BOTÃO MÚSICA
+========================= */
+.musica-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+}
+
+/* =========================
+   CURSOR
+========================= */
+body {
+  cursor: url('https://cur.cursors-4u.net/cursors/cur-11/cur1054.cur'), auto;
+}
+
+/* =========================
+   ANIMAÇÕES
+========================= */
+section {
+  animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   FUNDO ANIMADO
+========================= */
+#teiaCanvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: #000;
+}
+
+/* =========================
+   GLITCH EFFECT
+========================= */
+.glitch {
+  position: relative;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: white;
+}
+
+.glitch::before,
+.glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  left: 0;
+}
+
+.glitch::before {
+  animation: glitchTop 1s infinite linear alternate-reverse;
+  color: red;
+  clip-path: inset(0 0 50% 0);
+}
+
+.glitch::after {
+  animation: glitchBottom 1s infinite linear alternate-reverse;
+  color: blue;
+  clip-path: inset(50% 0 0 0);
+}
+
+@keyframes glitchTop {
+  0% { transform: translate(2px, -2px); }
+  100% { transform: translate(-2px, 2px); }
+}
+
+@keyframes glitchBottom {
+  0% { transform: translate(-2px, 2px); }
+  100% { transform: translate(2px, -2px); }
+}
+
+body {
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+body.loaded {
+  opacity: 1;
+}
+
+/* =========================
+   PLACEHOLDER (NOME, EMAIL, MENSAGEM)
+========================= */
+::placeholder {
+  color: #ccc !important;
+  opacity: 1;
+}
+
+/* Para garantir em todos navegadores */
+input::placeholder,
+textarea::placeholder {
+  color: #ccc !important;
+}
+
+/* Texto digitado */
+input, textarea {
+  color: #fff !important;
+}
+
+input, textarea {
+  background: #111 !important;
+  color: white !important;
+  border: 1px solid red !important;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+input:focus, textarea:focus {
+  box-shadow: 0 0 10px red !important;
+  border-color: red !important;
+}
+
+img {
+  border: 2px solid red;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+img:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 20px red;
+}
+
+/* =========================
+   GALERIA ORGANIZADA
+========================= */
+.img-box {
+  width: 100%;
+  height: 350px; /* aumenta a altura */
+  overflow: hidden;
+  border-radius: 12px;
+  border: 2px solid red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.modal-custom {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.95);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-custom img {
+  max-width: 90%;
+  max-height: 90%;
+  border: 3px solid red;
+  border-radius: 15px;
+}
+
+.lista-habilidades {
+  list-style: none; /* tira bolinha */
+  padding: 0;
+  text-align: center; /* centraliza texto */
+}
+
+.lista-habilidades li {
+  margin: 10px 0;
+}
